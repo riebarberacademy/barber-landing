@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rie BarberAcademy - Kelas Asas Gunting Rambut Profesional</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --primary-gold-hover: #F3CA4A;
+            --dark-bg: #121212;
+            --darker-bg: #0A0A0A;
+            --card-bg: #1E1E1E;
+            --text-light: #F5F5F5;
+            --text-muted: #A0A0A0;
+        }
+
+        /* Basic Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        .highlight { color: var(--primary-gold); }
+        .text-center { text-align: center; }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0; width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            padding: 15px 0;
+            z-index: 100;
+            border-bottom: 1px solid #333;
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; text-decoration: none; color: #fff; }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            font-weight: 700;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-gold { background: var(--primary-gold); color: #000; }
+        .btn-gold:hover { background: var(--primary-gold-hover); transform: translateY(-3px); }
+        .btn-outline { border: 2px solid var(--primary-gold); color: var(--primary-gold); background: transparent; padding: 10px 20px; }
+
+        /* Hero */
+        .hero {
+            padding: 150px 0 100px;
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=80') center/cover;
+            text-align: center;
+        }
+        .hero h1 { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; max-width: 800px; margin: 0 auto 40px; color: #ccc; }
+
+        /* Sections */
+        section { padding: 80px 0; }
+        .section-title { font-size: 2.5rem; margin-bottom: 15px; }
+        .section-subtitle { color: var(--text-muted); margin-bottom: 50px; }
+
+        /* Problem Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--card-bg); padding: 30px; border-radius: 10px; border-top: 4px solid #333; transition: 0.3s; }
+        .card:hover { border-color: var(--primary-gold); transform: translateY(-5px); }
+
+        /* Form */
+        .cta-section { background: #0a0a0a; border-top: 2px solid var(--primary-gold); }
+        .form-container { background: var(--card-bg); max-width: 600px; margin: 0 auto; padding: 40px; border-radius: 15px; }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-control { width: 100%; padding: 15px; background: #000; border: 1px solid #444; color: #fff; border-radius: 5px; }
+        
+        .success-box { display: none; background: rgba(46, 204, 113, 0.1); border: 1px solid #2ecc71; padding: 30px; border-radius: 10px; }
+
+        /* Footer */
+        footer { padding: 40px 0; text-align: center; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="logo">RIE <span class="highlight">BARBER</span>ACADEMY</a>
+            <a href="#daftar" class="btn btn-outline">Daftar Sekarang</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Ubah Minat Jadi <span class="highlight">Kerjaya Profesional!</span></h1>
+            <p>Belajar teknik guntingan 'fade' terkini dan pengurusan bisnes barber dalam masa 4 minggu sahaja.</p>
+            <a href="#daftar" class="btn btn-gold">TEMPAH TEMPAT SEKARANG</a>
+        </div>
+    </header>
+
+    <section id="masalah" class="text-center">
+        <div class="container">
+            <h2 class="section-title">Kenapa Anda Perlu Sertai Kami?</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>📈 Gaji Lebih Stabil</h3>
+                    <p>Kemahiran gunting rambut adalah kalis ekonomi. Orang sentiasa perlu gunting rambut!</p>
+                </div>
+                <div class="card">
+                    <h3>✂️ Teknik Hands-On</h3>
+                    <p>80% praktikal dengan model sebenar. Bukan sekadar teori dalam buku.</p>
+                </div>
+                <div class="card">
+                    <h3>💼 Bimbingan Bisnes</h3>
+                    <p>Kami ajar cara buka kedai dan marketing untuk tarik pelanggan setia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="daftar" class="cta-section text-center">
+        <div class="container">
+            <h2 class="section-title">Daftar Minat & Tebus <span class="highlight">Diskaun 20%</span></h2>
+            <p class="section-subtitle">Tawaran sah untuk 10 pendaftaran terawal bulan ini.</p>
+            
+            <div class="form-container" id="formWrapper">
+                <form id="barberForm">
+                    <div class="form-group">
+                        <label>Nama Penuh</label>
+                        <input type="text" id="name" class="form-control" placeholder="Nama anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label>No. WhatsApp</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Contoh: 0123456789" required>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width:100%">HANTAR MAKLUMAT</button>
+                </form>
+            </div>
+
+            <div id="successMsg" class="success-box">
+                <h3 style="color: #2ecc71;">🎉 Pendaftaran Diterima!</h3>
+                <p>Kami akan hubungi anda melalui WhatsApp dalam masa 24 jam.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Rie BarberAcademy. Rekaan Landing Page Profesional.</p>
+    </footer>
+
+    <script>
+        document.getElementById('barberForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('formWrapper').style.display = 'none';
+            document.getElementById('successMsg').style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
